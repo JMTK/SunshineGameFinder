@@ -4,6 +4,7 @@
 		<PublishTrimmed>True</PublishTrimmed>
 		<OutputType>Exe</OutputType>
 		<TargetFramework>net10.0</TargetFramework>
+		<RollForward>Major</RollForward>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 		<Title>Sunshine Game Finder</Title>
